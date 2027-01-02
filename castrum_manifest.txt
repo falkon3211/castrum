@@ -1,0 +1,4 @@
+CASTRUM 1
+surum=257
+L|99d3673792ec4f28d2225da2d9d32ceadfc50dd7|460191|launcher/CastrumLauncher.jar
+F|d4bead80167a1027ee15a7d63906424e8b221ea7|21|castrum_launcher.txt
